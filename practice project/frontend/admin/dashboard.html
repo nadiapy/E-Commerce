@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cupcake">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard — PawNest</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div id="admin-nav-root"></div>
+
+  <main class="max-w-7xl mx-auto px-4 lg:px-8 py-10 w-full">
+    <div class="flex flex-wrap items-center justify-between gap-4 mb-8">
+      <div>
+        <h1 class="text-3xl font-bold">Admin Dashboard</h1>
+        <p class="text-sm opacity-70">Overview of PawNest catalog, categories, and orders</p>
+      </div>
+      <div class="flex gap-2">
+        <a href="/admin/products.html" class="btn btn-primary btn-sm">Manage Products</a>
+        <a href="/admin/orders.html" class="btn btn-outline btn-sm">Manage Orders</a>
+      </div>
+    </div>
+
+    <div id="admin-stats" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-10"></div>
+
+    <div class="card bg-base-100 shadow-sm border border-base-200 p-6">
+      <div class="flex items-center justify-between mb-4">
+        <h2 class="text-xl font-bold">Recent Orders</h2>
+        <a href="/admin/orders.html" class="link link-primary text-sm">View all →</a>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="table table-zebra">
+          <thead>
+            <tr>
+              <th>Order</th>
+              <th>Customer</th>
+              <th>Items</th>
+              <th>Total</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="recent-orders-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

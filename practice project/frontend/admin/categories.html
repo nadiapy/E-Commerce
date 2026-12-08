@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cupcake">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manage Categories — PawNest Admin</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div id="admin-nav-root"></div>
+
+  <main class="max-w-7xl mx-auto px-4 lg:px-8 py-10 w-full">
+    <div class="flex items-center justify-between mb-6">
+      <h1 class="text-3xl font-bold">Manage Categories</h1>
+      <button class="btn btn-primary btn-sm" onclick="openCategoryModal()">+ Add Category</button>
+    </div>
+
+    <div class="card bg-base-100 shadow-sm border border-base-200 p-4 overflow-x-auto">
+      <table class="table table-zebra">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Slug</th>
+            <th>Description</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="admin-categories-body"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <dialog id="category-modal" class="modal">
+    <div class="modal-box">
+      <h3 id="category-modal-title" class="font-bold text-xl mb-4">Add New Category</h3>
+      <form id="category-form" class="flex flex-col gap-3">
+        <input id="cat-id" type="hidden" />
+        <input id="cat-name" type="text" required placeholder="Category Name" class="input input-bordered w-full" />
+        <input id="cat-slug" type="text" placeholder="Slug (optional, auto-generated)" class="input input-bordered w-full" />
+        <textarea id="cat-desc" rows="3" placeholder="Description (optional)" class="textarea textarea-bordered w-full"></textarea>
+        <div class="modal-action">
+          <button type="button" class="btn btn-ghost" onclick="document.getElementById('category-modal').close()">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Category</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cupcake">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop All Products — PawNest</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div id="navbar-root"></div>
+
+  <main class="max-w-7xl mx-auto px-4 lg:px-8 py-10 w-full">
+    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
+      <div>
+        <h1 class="text-3xl font-bold">Pet Supplies Catalog</h1>
+        <p id="catalog-count" class="text-sm opacity-70 mt-1">Loading products...</p>
+      </div>
+      <div class="flex flex-wrap gap-3">
+        <input id="filter-search" type="search" placeholder="Search products..." class="input input-bordered w-full sm:w-56" />
+        <select id="filter-category" class="select select-bordered">
+          <option value="">All Categories</option>
+        </select>
+        <select id="filter-sort" class="select select-bordered">
+          <option value="newest">Newest</option>
+          <option value="price_asc">Price: Low to High</option>
+          <option value="price_desc">Price: High to Low</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+  </main>
+
+  <div id="footer-root"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/products.js"></script>
+</body>
+</html>

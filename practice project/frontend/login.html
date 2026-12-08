@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cupcake">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In — PawNest</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div id="navbar-root"></div>
+
+  <main class="flex items-center justify-center px-4 py-14">
+    <div class="card bg-base-100 w-full max-w-md shadow-md border border-base-200 p-8">
+      <div class="text-center mb-6">
+        <div class="text-4xl mb-2">🐾</div>
+        <h1 class="text-2xl font-bold">Welcome Back</h1>
+        <p class="text-sm opacity-70">Sign in to your PawNest account</p>
+      </div>
+
+      <div id="auth-error" class="alert alert-error hidden mb-4 text-sm"></div>
+
+      <form id="login-form" class="flex flex-col gap-4">
+        <div class="form-control">
+          <label class="label"><span class="label-text font-medium">Email</span></label>
+          <input id="login-email" type="email" required placeholder="you@example.com" class="input input-bordered w-full" />
+        </div>
+        <div class="form-control">
+          <label class="label"><span class="label-text font-medium">Password</span></label>
+          <input id="login-password" type="password" required placeholder="••••••••" class="input input-bordered w-full" />
+        </div>
+        <button id="login-submit" type="submit" class="btn btn-primary w-full mt-2">Sign In</button>
+      </form>
+
+      <p class="text-center text-sm mt-6 opacity-80">
+        Don't have an account? <a href="/register.html" class="link link-primary font-semibold">Sign up</a>
+      </p>
+    </div>
+  </main>
+
+  <div id="footer-root"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>
