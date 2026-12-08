@@ -1,0 +1,31 @@
+services:
+  db:
+    image: postgres:16
+    container_name: crotech-db
+    environment:
+      POSTGRES_USER: crotech_user
+      POSTGRES_PASSWORD: crotech_password
+      POSTGRES_DB: crotech_store
+    ports:
+      - "5434:5432"
+    volumes:
+      - crotech_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U crotech_user -d crotech_store"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build: .
+    container_name: crotech-api
+    environment:
+      DATABASE_URL: postgresql+psycopg://crotech_user:crotech_password@db:5432/crotech_store
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  crotech_postgres_data:

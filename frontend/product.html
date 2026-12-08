@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product | Crotech Handmade Boutique</title>
+  <script>
+    if (window.location.pathname.indexOf("/product/") !== -1) {
+      var baseEl = document.createElement("base");
+      baseEl.href = "/";
+      document.head.appendChild(baseEl);
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="product-detail-body">
+  <div class="promo-bar">
+    <span>Handcrafted in Small Batches</span>
+    <span class="promo-sep" aria-hidden="true">✦</span>
+    <span>Complimentary Shipping Over Rs. 5,000</span>
+    <span class="promo-sep" aria-hidden="true">✦</span>
+    <span>100% Natural Soft Cotton Yarn</span>
+  </div>
+
+  <header class="site-header">
+    <a class="logo" href="/" id="navLogoLink">CROTECH<span>.</span></a>
+    <nav aria-label="Primary navigation">
+      <a href="/#home" data-shop-link="#home">Home</a>
+      <a href="/#collections" data-shop-link="#collections">Categories</a>
+      <a href="/#shop" data-shop-link="#shop">Bestsellers</a>
+      <a href="/#featured" data-shop-link="#featured">Editorial</a>
+      <a href="/#about" data-shop-link="#about">Our Story</a>
+    </nav>
+    <div class="header-right">
+      <button class="cart-button" id="cartButton" type="button" aria-label="Open shopping cart">
+        <svg class="bag-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 7h12l1 13H5L6 7z"></path>
+          <path d="M9 7V6a3 3 0 0 1 6 0v1"></path>
+        </svg>
+        <span>Bag</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="product-detail-page">
+    <div class="detail-topbar">
+      <a href="/#shop" id="backToShopLink" class="back-shop-link">
+        <span aria-hidden="true">&larr;</span>
+        <span>Back to shop</span>
+      </a>
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="/" data-shop-link="#home">Home</a>
+        <span class="breadcrumb-sep" aria-hidden="true">/</span>
+        <a href="/#shop" data-shop-link="#shop">Shop</a>
+        <span class="breadcrumb-sep" aria-hidden="true">/</span>
+        <span id="breadcrumbProduct" aria-current="page">Product</span>
+      </nav>
+    </div>
+
+    <!-- Friendly Product Not Found state -->
+    <section id="productNotFound" class="not-found-card" hidden>
+      <p class="eyebrow">✦ PRODUCT NOT FOUND</p>
+      <h1>We couldn&rsquo;t find that crochet piece</h1>
+      <p>The product you&rsquo;re looking for may have moved or is no longer available in our boutique catalogue.</p>
+      <a href="/#shop" class="primary-button" data-shop-link="#shop">
+        <span>Back to Shop</span>
+        <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+    </section>
+
+    <!-- Main Product Detail View -->
+    <article id="productDetailMain" class="detail-layout">
+      <!-- Left: Large Gallery Image + Thumbnails -->
+      <div class="detail-gallery">
+        <div class="detail-main-frame">
+          <img
+            id="detailMainImage"
+            class="detail-main-img"
+            src="Images/cream-crochet-tote-bag.jpg"
+            alt="Product image"
+            width="720"
+            height="828"
+          >
+          <span id="detailBadge" class="product-badge" hidden>Featured</span>
+        </div>
+        <div id="detailThumbs" class="detail-thumbs" role="group" aria-label="Product image gallery"></div>
+      </div>
+
+      <!-- Right: Product Information & Purchase Controls -->
+      <div class="detail-info">
+        <p id="detailCategoryEyebrow" class="eyebrow">✦ HANDCRAFTED</p>
+        <h1 id="detailTitle" class="detail-title">Loading product...</h1>
+
+        <div class="detail-meta-row">
+          <div id="detailRating" class="detail-rating">
+            <span class="rating-stars" id="detailStars" aria-label="5 out of 5 stars">★★★★★</span>
+            <span class="rating-text" id="detailRatingText">4.9 (25 reviews)</span>
+          </div>
+          <span class="detail-meta-dot" aria-hidden="true">·</span>
+          <div id="detailStock" class="detail-stock stock-in">
+            <span class="stock-dot" aria-hidden="true"></span>
+            <span id="detailStockText">In stock</span>
+          </div>
+        </div>
+
+        <p id="detailPrice" class="detail-price">Rs. 0</p>
+        <p id="detailDescription" class="detail-description"></p>
+
+        <!-- Color Swatches (only shown if product has colors) -->
+        <div class="detail-option-group" id="colorOptionGroup" hidden>
+          <div class="option-label-row">
+            <span class="option-label">Color</span>
+            <strong id="selectedColorName" class="option-selected"></strong>
+          </div>
+          <div id="detailColors" class="detail-color-swatches" role="group" aria-label="Select color"></div>
+        </div>
+
+        <!-- Size Selector (only shown for wearables like sweaters) -->
+        <div class="detail-option-group" id="sizeOptionGroup" hidden>
+          <div class="option-label-row">
+            <span class="option-label">Size</span>
+            <strong id="selectedSizeName" class="option-selected">M</strong>
+          </div>
+          <div id="detailSizes" class="detail-size-options" role="group" aria-label="Select size"></div>
+        </div>
+
+        <!-- Quantity + Add to Cart -->
+        <div class="detail-purchase-row">
+          <div class="detail-qty-box" role="group" aria-label="Select quantity">
+            <button type="button" id="qtyDecrease" class="detail-qty-btn" aria-label="Decrease quantity">&minus;</button>
+            <span id="qtyDisplay" class="detail-qty-value" aria-live="polite">1</span>
+            <button type="button" id="qtyIncrease" class="detail-qty-btn" aria-label="Increase quantity">+</button>
+          </div>
+          <button type="button" id="detailAddToCart" class="add-button detail-add-btn">
+            <svg class="bag-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 7h12l1 13H5L6 7z"></path>
+              <path d="M9 7V6a3 3 0 0 1 6 0v1"></path>
+            </svg>
+            <span id="detailAddLabel">Add to Cart</span>
+          </button>
+        </div>
+
+        <div class="detail-reassurance">
+          <span>✦ Hand-stitched in small batches</span>
+          <span>✦ Free shipping over Rs. 5,000</span>
+          <span>✦ Easy 7-day exchanges</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Details / Care / Shipping Tabs -->
+    <section id="productTabsSection" class="detail-tabs-section">
+      <div class="detail-tabs-nav" role="tablist" aria-label="Product information tabs">
+        <button type="button" id="tabDetails" class="detail-tab active" role="tab" aria-selected="true" aria-controls="panelDetails" data-tab="details">Product Details</button>
+        <button type="button" id="tabCare" class="detail-tab" role="tab" aria-selected="false" aria-controls="panelCare" data-tab="care">Care Instructions</button>
+        <button type="button" id="tabShipping" class="detail-tab" role="tab" aria-selected="false" aria-controls="panelShipping" data-tab="shipping">Shipping &amp; Returns</button>
+      </div>
+
+      <div id="panelDetails" class="detail-tab-panel active" role="tabpanel" aria-labelledby="tabDetails">
+        <ul id="detailList" class="detail-bullet-list"></ul>
+      </div>
+      <div id="panelCare" class="detail-tab-panel" role="tabpanel" aria-labelledby="tabCare" hidden>
+        <ul id="careList" class="detail-bullet-list"></ul>
+      </div>
+      <div id="panelShipping" class="detail-tab-panel" role="tabpanel" aria-labelledby="tabShipping" hidden>
+        <ul id="shippingList" class="detail-bullet-list"></ul>
+      </div>
+    </section>
+
+    <!-- You May Also Like -->
+    <section id="relatedSection" class="related-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">✦ CURATED FOR YOU</p>
+          <h2>You May <em>Also Like</em></h2>
+        </div>
+        <a href="/#shop" class="secondary-button" data-shop-link="#shop">View All Products</a>
+      </div>
+      <div id="relatedGrid" class="product-grid"></div>
+    </section>
+  </main>
+
+  <!-- Shared Shopping Bag Drawer -->
+  <div class="cart-overlay" id="cartOverlay" aria-hidden="true">
+    <div class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <div class="cart-heading">
+        <div>
+          <p class="eyebrow">SHOPPING BAG</p>
+          <h2 id="cartTitle">Your Bag</h2>
+        </div>
+        <button id="closeCart" class="icon-button" type="button" aria-label="Close cart">&times;</button>
+      </div>
+
+      <div id="cartItems" class="cart-items"></div>
+
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Total</span>
+          <strong id="cartTotal">Rs. 0</strong>
+        </div>
+        <button id="checkoutButton" class="primary-button full-button" type="button">Continue to Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared Checkout Modal -->
+  <div class="modal-overlay" id="checkoutModal" aria-hidden="true">
+    <form class="checkout-form" id="checkoutForm" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <div class="cart-heading">
+        <div>
+          <p class="eyebrow">COMPLETE ORDER</p>
+          <h2 id="checkoutTitle">Delivery Details</h2>
+        </div>
+        <button type="button" id="closeCheckout" class="icon-button" aria-label="Close checkout">&times;</button>
+      </div>
+      <div class="checkout-summary" id="checkoutSummary"></div>
+      <input name="customer_name" placeholder="Full name" required>
+      <input name="email" type="email" placeholder="Email address" required>
+      <input name="phone" placeholder="Phone number" required>
+      <textarea name="address" placeholder="Full delivery address" required></textarea>
+      <button class="primary-button full-button" type="submit">Place Order</button>
+      <p id="checkoutMessage" class="status-message" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+
+  <div class="theme-switcher" id="themeSwitcher" role="region" aria-label="Color theme switcher">
+    <span class="theme-switcher-label">Theme</span>
+    <button type="button" class="theme-swatch active" data-theme-choice="warm-earthy" data-theme-label="Warm &amp; Earthy" title="Warm Terracotta, Cream &amp; Sage" aria-label="Warm and Earthy theme" aria-pressed="true"></button>
+    <button type="button" class="theme-swatch" data-theme-choice="sage-rose" data-theme-label="Sage, Rose &amp; Gold" title="Sage Green, Rose &amp; Gold" aria-label="Sage Green, Rose and Gold theme" aria-pressed="false"></button>
+    <button type="button" class="theme-swatch" data-theme-choice="blush-plum" data-theme-label="Blush Rose &amp; Plum" title="Blush Rose, Berry Plum &amp; Gold" aria-label="Blush Rose, Berry Plum and Gold theme" aria-pressed="false"></button>
+    <button type="button" class="theme-swatch" data-theme-choice="navy-gold" data-theme-label="Midnight Navy &amp; Gold" title="Midnight Navy, Pearl &amp; Champagne Gold" aria-label="Midnight Navy, Pearl and Champagne Gold theme" aria-pressed="false"></button>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h2>CROTECH<span>.</span></h2>
+        <p>Handcrafted crochet bags, pouches, accessories, and cozy knitwear made slowly in warm, timeless tones.</p>
+        <p class="footer-note">Crafted with care · Small-batch studio pieces.</p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Shop</h3>
+        <a href="/#collections" data-shop-link="#collections">Crochet Bags</a>
+        <a href="/#collections" data-shop-link="#collections">Handmade Accessories</a>
+        <a href="/#collections" data-shop-link="#collections">Pouches</a>
+        <a href="/#shop" data-shop-link="#shop">Knitted Products</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Boutique</h3>
+        <a href="/#home" data-shop-link="#home">Home</a>
+        <a href="/#featured" data-shop-link="#featured">Editorial Lookbook</a>
+        <a href="/#about" data-shop-link="#about">Our Story</a>
+        <a href="/#testimonials" data-shop-link="#testimonials">Reviews</a>
+      </div>
+
+      <div class="footer-social">
+        <h3>Customer Care</h3>
+        <a href="#cart" id="footerCartLink">Shopping Bag</a>
+        <a href="/#newsletter" data-shop-link="#newsletter">Studio Newsletter</a>
+        <a href="mailto:hello@crotech.com">hello@crotech.com</a>
+        <div class="social-icons" aria-label="Social media links">
+          <a href="/#instagram" class="social-pill" data-shop-link="#instagram" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+              <circle cx="12" cy="12" r="4"></circle>
+              <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"></circle>
+            </svg>
+          </a>
+          <a href="/#instagram" class="social-pill" data-shop-link="#instagram" aria-label="Pinterest">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M9.5 19l1.8-6.5"></path>
+              <path d="M10.5 14.5c.6.8 1.6 1.2 2.6 1.1 2.2-.2 3.7-2.2 3.5-4.5-.2-2.2-2.1-3.8-4.5-3.6-2.5.2-4.2 2.1-4.1 4.4"></path>
+            </svg>
+          </a>
+          <a href="/#instagram" class="social-pill" data-shop-link="#instagram" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 3h-3a4 4 0 0 0-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2V3z"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Crotech Handmade Boutique. All rights reserved.</p>
+      <p>Slow-made crochet &amp; knitwear ✦</p>
+    </div>
+  </footer>
+
+  <script src="products.js"></script>
+  <script src="product.js"></script>
+</body>
+</html>

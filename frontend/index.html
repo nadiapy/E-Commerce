@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crotech | Handcrafted Crochet Boutique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- 1. Announcement Bar -->
+  <div class="promo-bar">
+    <span>Handcrafted in Small Batches</span>
+    <span class="promo-sep" aria-hidden="true">✦</span>
+    <span>Complimentary Shipping Over Rs. 5,000</span>
+    <span class="promo-sep" aria-hidden="true">✦</span>
+    <span>100% Natural Soft Cotton Yarn</span>
+  </div>
+
+  <!-- 1. Minimalist Navigation -->
+  <header class="site-header">
+    <a class="logo" href="#home">CROTECH<span>.</span></a>
+    <nav aria-label="Primary navigation">
+      <a href="#home">Home</a>
+      <a href="#collections">Categories</a>
+      <a href="#shop">Bestsellers</a>
+      <a href="#featured">Editorial</a>
+      <a href="#about">Our Story</a>
+    </nav>
+    <div class="header-right">
+      <div class="header-search">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="M20 20l-3.5-3.5"></path>
+        </svg>
+        <input type="search" id="searchInput" placeholder="Search crochet pieces..." aria-label="Search products">
+      </div>
+      <button class="cart-button" id="cartButton" type="button" aria-label="Open shopping cart">
+        <svg class="bag-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 7h12l1 13H5L6 7z"></path>
+          <path d="M9 7V6a3 3 0 0 1 6 0v1"></path>
+        </svg>
+        <span>Bag</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. Editorial Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow eyebrow-pill">✦ THE ARTISAN EDIT · 2026</p>
+        <h1>Handcrafted warmth.<br><em>Woven for everyday luxury.</em></h1>
+        <p class="hero-description">Slow-made crochet bags, heirloom knitwear, and delicate handmade accessories crafted
+          stitch by stitch in warm, earthy tones.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#shop">
+            <span>Shop Bestsellers</span>
+            <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="secondary-button" href="#featured">View Editorial</a>
+        </div>
+
+        <div class="hero-metrics" aria-label="Boutique highlights">
+          <div class="hero-metric">
+            <strong>100%</strong>
+            <span>Hand-Stitched</span>
+          </div>
+          <div class="hero-metric-divider" aria-hidden="true"></div>
+          <div class="hero-metric">
+            <strong>4.9 ★</strong>
+            <span>Customer Rated</span>
+          </div>
+          <div class="hero-metric-divider" aria-hidden="true"></div>
+          <div class="hero-metric">
+            <strong>Small Batch</strong>
+            <span>Natural Fibers</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-gallery-frame">
+        <div class="hero-gallery" id="heroGallery">
+          <img id="heroMainImage" class="hero-main-img" src="Images/Crochet Rose Cardigan.jpg"
+            alt="White handcrafted crochet rose cardigan sweater" title="Click to see next image">
+          <div class="hero-gallery-overlay">
+            <div class="hero-gallery-top">
+              <span class="hero-caption" id="heroCaption">White Rose Knit Cardigan</span>
+              <span class="hero-counter" id="heroCounter">1 / 3</span>
+            </div>
+            <div class="hero-gallery-controls">
+              <button type="button" class="hero-nav-btn" id="heroPrev" aria-label="Previous image">&#8249;</button>
+              <button type="button" class="hero-nav-btn" id="heroNext" aria-label="Next image">&#8250;</button>
+            </div>
+            <div class="hero-gallery-bottom">
+              <div class="hero-thumbs" id="heroThumbs" aria-label="Choose home image"></div>
+              <span class="hero-hint">Click photo to switch</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee-track">
+        <span>HANDMADE CROCHET</span><span class="marquee-star">✦</span>
+        <span>NATURAL COTTON YARN</span><span class="marquee-star">✦</span>
+        <span>SMALL BATCH CRAFT</span><span class="marquee-star">✦</span>
+        <span>TIMELESS KNITWEAR</span><span class="marquee-star">✦</span>
+        <span>ARTISANAL BAGS &amp; POUCHES</span><span class="marquee-star">✦</span>
+        <span>SLOW FASHION BOUTIQUE</span><span class="marquee-star">✦</span>
+        <span>HANDMADE CROCHET</span><span class="marquee-star">✦</span>
+        <span>NATURAL COTTON YARN</span><span class="marquee-star">✦</span>
+        <span>SMALL BATCH CRAFT</span><span class="marquee-star">✦</span>
+        <span>TIMELESS KNITWEAR</span><span class="marquee-star">✦</span>
+        <span>ARTISANAL BAGS &amp; POUCHES</span><span class="marquee-star">✦</span>
+        <span>SLOW FASHION BOUTIQUE</span><span class="marquee-star">✦</span>
+      </div>
+    </div>
+
+    <!-- 3. Curated Category Cards -->
+    <section class="collections-section reveal" id="collections">
+      <div class="collections-heading">
+        <p class="eyebrow">✦ SHOP BY CATEGORY</p>
+        <h2>Curated <em>Collections</em></h2>
+        <p>Thoughtfully designed pieces across bags, accessories, pouches, and cozy knitwear.</p>
+      </div>
+
+      <div class="collections-grid collections-grid-four">
+        <a href="#shop" class="collection-card" data-category="bags">
+          <img src="Images/cream-crochet-tote-bag.jpg" alt="Handcrafted Crochet Bags">
+          <div class="collection-content">
+            <span>01 · SIGNATURE</span>
+            <h3>Crochet Bags</h3>
+            <p>Sculpted totes &amp; carryalls</p>
+            <b class="collection-cta">Explore &rarr;</b>
+          </div>
+        </a>
+
+        <a href="#shop" class="collection-card" data-category="bags">
+          <img src="Images/floral-shoulder-bag.jpg" alt="Handmade Crochet Accessories">
+          <div class="collection-content">
+            <span>02 · ARTISAN</span>
+            <h3>Handmade Accessories</h3>
+            <p>Botanical stitches &amp; accents</p>
+            <b class="collection-cta">Explore &rarr;</b>
+          </div>
+        </a>
+
+        <a href="#shop" class="collection-card" data-category="bags">
+          <img src="Images/rose-bag.jpg" alt="Handcrafted Crochet Pouches">
+          <div class="collection-content">
+            <span>03 · ESSENTIALS</span>
+            <h3>Pouches</h3>
+            <p>Compact companions for outings</p>
+            <b class="collection-cta">Explore &rarr;</b>
+          </div>
+        </a>
+
+        <a href="#shop" class="collection-card" data-category="sweaters">
+          <img src="Images/Crochet Rose Cardigan.jpg" alt="Handmade Knitted Products">
+          <div class="collection-content">
+            <span>04 · KNITWEAR</span>
+            <h3>Knitted Products</h3>
+            <p>Cardigans, vests &amp; cozy layers</p>
+            <b class="collection-cta">Explore &rarr;</b>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- 4. Bestsellers Product Grid (Powered by FastAPI) -->
+    <section class="shop-section reveal" id="shop">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">✦ MOST LOVED PIECES</p>
+          <h2>Our <em>Bestsellers</em></h2>
+        </div>
+        <div class="filters">
+          <select id="categoryFilter" aria-label="Filter by category">
+            <option value="">All Categories</option>
+          </select>
+        </div>
+      </div>
+
+      <p id="statusMessage" class="status-message" role="status" aria-live="polite"></p>
+      <div id="productGrid" class="product-grid"></div>
+    </section>
+
+    <!-- 5. Featured Collection Editorial Section -->
+    <section class="editorial-section reveal" id="featured">
+      <div class="editorial-header">
+        <div>
+          <p class="eyebrow">✦ FEATURED COLLECTION · ISSUE 04</p>
+          <h2>The Warmth of <em>Slow Craft</em></h2>
+        </div>
+        <p class="editorial-lead">Designed for unhurried mornings and golden-hour outings, our seasonal capsule
+          celebrates tactile crochet weaves and organic color harmony.</p>
+      </div>
+
+      <div class="editorial-grid">
+        <div class="editorial-feature-large">
+          <div class="editorial-image-wrap">
+            <img src="Images/hero-image.jpg" alt="Sunlit Striped Crochet Tote Editorial">
+            <span class="editorial-tag">Limited Capsule</span>
+          </div>
+          <div class="editorial-feature-caption">
+            <div>
+              <h3>The Sunlit Market Tote</h3>
+              <p>Hand-crocheted in breathable cotton cord with generous everyday volume.</p>
+            </div>
+            <a href="#shop" class="editorial-link" data-editorial-category="bags">Shop Bags &rarr;</a>
+          </div>
+        </div>
+
+        <div class="editorial-side-stack">
+          <div class="editorial-side-card">
+            <div class="editorial-side-img">
+              <img src="Images/Crochet Vest.jpg" alt="Artisanal Crochet Knit Layer">
+            </div>
+            <div class="editorial-side-body">
+              <span class="editorial-mini-tag">Knitwear Edit</span>
+              <h3>Textured Knit Layers</h3>
+              <p>Open-stitch handcrafted vests and cardigans made for effortless layering across seasons.</p>
+              <a href="#shop" class="editorial-link" data-editorial-category="sweaters">Shop Knits &rarr;</a>
+            </div>
+          </div>
+
+          <div class="editorial-side-card">
+            <div class="editorial-side-img">
+              <img src="Images/cream-crochet-bag.jpg" alt="Neutral Cream Crochet Handbag">
+            </div>
+            <div class="editorial-side-body">
+              <span class="editorial-mini-tag">Everyday Minimal</span>
+              <h3>Soft Neutral Silhouettes</h3>
+              <p>Cream and earthy weaves crafted to elevate both traditional and modern wardrobes.</p>
+              <a href="#shop" class="editorial-link" data-editorial-category="bags">Explore Edit &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Brand Story & Craftsmanship Section -->
+    <section class="about-section reveal" id="about">
+      <div class="about-inner">
+        <div class="about-visual">
+          <div class="about-photo-main">
+            <img src="Images/Crochet Rose Cardigan.jpg" alt="Handcrafted crochet cardigan">
+          </div>
+          <div class="about-photo-accent">
+            <img src="Images/cream-crochet-tote-bag.jpg" alt="Cream crochet tote bag">
+          </div>
+          <div class="about-seal" aria-hidden="true">
+            <span>EST. 2026</span>
+            <strong>Handcrafted</strong>
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <p class="eyebrow">✦ OUR BRAND STORY</p>
+          <h2>Every stitch carries <em>human warmth.</em></h2>
+          <p>At Crotech, we believe fashion should feel personal, calm, and enduring. Each crochet bag, pouch, and knit
+            sweater is crafted slowly by hand — never mass-produced — honoring traditional needlework with a minimal
+            modern silhouette.</p>
+          <p>We work exclusively with soft, tactile yarns in earthy terracotta, cream, and botanical tones so every
+            piece becomes a cherished staple you reach for season after season.</p>
+
+          <div class="story-pillars">
+            <div class="story-pillar">
+              <span class="pillar-dot" aria-hidden="true"></span>
+              <div>
+                <strong>Slow Hand-Stitching</strong>
+                <p>Hours of patient craftsmanship woven into every single piece.</p>
+              </div>
+            </div>
+            <div class="story-pillar">
+              <span class="pillar-dot" aria-hidden="true"></span>
+              <div>
+                <strong>Natural Soft Fibers</strong>
+                <p>Breathable, durable cotton and cozy yarn blends selected for comfort.</p>
+              </div>
+            </div>
+            <div class="story-pillar">
+              <span class="pillar-dot" aria-hidden="true"></span>
+              <div>
+                <strong>Thoughtful Keepsake Packaging</strong>
+                <p>Wrapped gently in earth-toned tissue for an unforgettable unboxing.</p>
+              </div>
+            </div>
+          </div>
+
+          <a class="primary-button" href="#shop">
+            <span>Discover the Collection</span>
+            <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Customer Testimonials -->
+    <section class="testimonials-section reveal" id="testimonials">
+      <div class="collections-heading">
+        <p class="eyebrow">✦ KIND WORDS</p>
+        <h2>Loved by Our <em>Community</em></h2>
+        <p>Stories from customers carrying and wearing Crotech pieces every day.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <article class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="testimonial-quote">“The Everyday Tote Bag is even more stunning in person. The crochet tension is so
+            neat and sturdy, and the cream tone goes with every single outfit I wear.”</p>
+          <div class="testimonial-author">
+            <span class="author-avatar" aria-hidden="true">AK</span>
+            <div>
+              <strong>Ayesha Khan</strong>
+              <span>Verified Buyer · Islamabad</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="testimonial-quote">“My Relaxed Cardigan feels like a warm hug. You can truly feel the love and care
+            in the hand-stitched floral details — I get compliments every time I step out.”</p>
+          <div class="testimonial-author">
+            <span class="author-avatar" aria-hidden="true">MR</span>
+            <div>
+              <strong>Mahnoor Raza</strong>
+              <span>Verified Buyer · Lahore</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="testimonial-quote">“From the thoughtful packaging to the quality of the yarn, Crotech feels like a
+            true luxury boutique. My rose crossbody pouch is my new weekend favorite.”</p>
+          <div class="testimonial-author">
+            <span class="author-avatar" aria-hidden="true">ZT</span>
+            <div>
+              <strong>Zara Tariq</strong>
+              <span>Verified Buyer · Karachi</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. Instagram Gallery -->
+    <section class="instagram-section reveal" id="instagram">
+      <div class="instagram-header">
+        <div>
+          <p class="eyebrow">✦ IN THE WILD</p>
+          <h2>Follow <em>@crotech.studio</em></h2>
+        </div>
+        <a href="#newsletter" class="secondary-button">Join the Community</a>
+      </div>
+
+      <div class="instagram-grid">
+        <a href="#shop" class="insta-tile" aria-label="View yellow crochet bag on Instagram">
+          <img src="Images/hero-image.jpg" alt="Yellow striped crochet tote bag">
+          <span class="insta-overlay">@crotech.studio</span>
+        </a>
+        <a href="#shop" class="insta-tile" aria-label="View crochet rose cardigan on Instagram">
+          <img src="Images/Crochet Rose Cardigan.jpg" alt="White crochet rose cardigan">
+          <span class="insta-overlay">@crotech.studio</span>
+        </a>
+        <a href="#shop" class="insta-tile" aria-label="View cream crochet tote bag on Instagram">
+          <img src="Images/cream-crochet-tote-bag.jpg" alt="Cream crochet tote bag">
+          <span class="insta-overlay">@crotech.studio</span>
+        </a>
+        <a href="#shop" class="insta-tile" aria-label="View floral crochet shoulder bag on Instagram">
+          <img src="Images/floral-shoulder-bag.jpg" alt="Floral crochet shoulder bag">
+          <span class="insta-overlay">@crotech.studio</span>
+        </a>
+        <a href="#shop" class="insta-tile" aria-label="View crochet vest on Instagram">
+          <img src="Images/Crochet Vest.jpg" alt="Handcrafted crochet vest">
+          <span class="insta-overlay">@crotech.studio</span>
+        </a>
+        <a href="#shop" class="insta-tile" aria-label="View rose crochet bag on Instagram">
+          <img src="Images/rose-bag.jpg" alt="Rose crochet shoulder bag">
+          <span class="insta-overlay">@crotech.studio</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 8. Newsletter Subscription Section -->
+    <section class="newsletter-section reveal" id="newsletter">
+      <div class="newsletter-card">
+        <p class="eyebrow">✦ STUDIO NOTES</p>
+        <h2>Receive <em>10% off</em> your first handmade order</h2>
+        <p class="newsletter-copy">Subscribe for early access to limited crochet drops, behind-the-scenes studio
+          stories, and seasonal knitwear launches.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email address"
+            aria-label="Email address for newsletter" required>
+          <button type="submit" class="primary-button">Subscribe</button>
+        </form>
+        <p id="newsletterMessage" class="newsletter-status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shopping Bag Drawer (Existing Cart Functionality) -->
+  <div class="cart-overlay" id="cartOverlay" aria-hidden="true">
+    <div class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <div class="cart-heading">
+        <div>
+          <p class="eyebrow">SHOPPING BAG</p>
+          <h2 id="cartTitle">Your Bag</h2>
+        </div>
+        <button id="closeCart" class="icon-button" type="button" aria-label="Close cart">&times;</button>
+      </div>
+
+      <div id="cartItems" class="cart-items"></div>
+
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Total</span>
+          <strong id="cartTotal">Rs. 0</strong>
+        </div>
+        <button id="checkoutButton" class="primary-button full-button" type="button">Continue to Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal (Existing POST /api/orders Functionality) -->
+  <div class="modal-overlay" id="checkoutModal" aria-hidden="true">
+    <form class="checkout-form" id="checkoutForm" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <div class="cart-heading">
+        <div>
+          <p class="eyebrow">COMPLETE ORDER</p>
+          <h2 id="checkoutTitle">Delivery Details</h2>
+        </div>
+        <button type="button" id="closeCheckout" class="icon-button" aria-label="Close checkout">&times;</button>
+      </div>
+      <div class="checkout-summary" id="checkoutSummary"></div>
+      <input name="customer_name" placeholder="Full name" required>
+      <input name="email" type="email" placeholder="Email address" required>
+      <input name="phone" placeholder="Phone number" required>
+      <textarea name="address" placeholder="Full delivery address" required></textarea>
+      <button class="primary-button full-button" type="submit">Place Order</button>
+      <p id="checkoutMessage" class="status-message" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+
+  <div class="theme-switcher" id="themeSwitcher" role="region" aria-label="Color theme switcher">
+    <span class="theme-switcher-label">Theme</span>
+    <button type="button" class="theme-swatch active" data-theme-choice="warm-earthy"
+      data-theme-label="Warm &amp; Earthy" title="Warm Terracotta, Cream &amp; Sage" aria-label="Warm and Earthy theme"
+      aria-pressed="true"></button>
+    <button type="button" class="theme-swatch" data-theme-choice="sage-rose" data-theme-label="Sage, Rose &amp; Gold"
+      title="Sage Green, Rose &amp; Gold" aria-label="Sage Green, Rose and Gold theme" aria-pressed="false"></button>
+    <button type="button" class="theme-swatch" data-theme-choice="blush-plum" data-theme-label="Blush Rose &amp; Plum"
+      title="Blush Rose, Berry Plum &amp; Gold" aria-label="Blush Rose, Berry Plum and Gold theme"
+      aria-pressed="false"></button>
+    <button type="button" class="theme-swatch" data-theme-choice="navy-gold" data-theme-label="Midnight Navy &amp; Gold"
+      title="Midnight Navy, Pearl &amp; Champagne Gold" aria-label="Midnight Navy, Pearl and Champagne Gold theme"
+      aria-pressed="false"></button>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- 8. Professional Boutique Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h2>CROTECH<span>.</span></h2>
+        <p>Handcrafted crochet bags, pouches, accessories, and cozy knitwear made slowly in warm, timeless tones.</p>
+        <p class="footer-note">Crafted with care · Small-batch studio pieces.</p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Shop</h3>
+        <a href="#collections">Crochet Bags</a>
+        <a href="#collections">Handmade Accessories</a>
+        <a href="#collections">Pouches</a>
+        <a href="#shop">Knitted Products</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Boutique</h3>
+        <a href="#home">Home</a>
+        <a href="#featured">Editorial Lookbook</a>
+        <a href="#about">Our Story</a>
+        <a href="#testimonials">Reviews</a>
+      </div>
+
+      <div class="footer-social">
+        <h3>Customer Care</h3>
+        <a href="#cart" id="footerCartLink">Shopping Bag</a>
+        <a href="#newsletter">Studio Newsletter</a>
+        <a href="mailto:hello@crotech.com">hello@crotech.com</a>
+        <div class="social-icons" aria-label="Social media links">
+          <a href="#instagram" class="social-pill" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+              <circle cx="12" cy="12" r="4"></circle>
+              <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"></circle>
+            </svg>
+          </a>
+          <a href="#instagram" class="social-pill" aria-label="Pinterest">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M9.5 19l1.8-6.5"></path>
+              <path
+                d="M10.5 14.5c.6.8 1.6 1.2 2.6 1.1 2.2-.2 3.7-2.2 3.5-4.5-.2-2.2-2.1-3.8-4.5-3.6-2.5.2-4.2 2.1-4.1 4.4">
+              </path>
+            </svg>
+          </a>
+          <a href="#instagram" class="social-pill" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 3h-3a4 4 0 0 0-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2V3z"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Crotech Handmade Boutique. All rights reserved.</p>
+      <p>Slow-made crochet &amp; knitwear ✦</p>
+    </div>
+  </footer>
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
