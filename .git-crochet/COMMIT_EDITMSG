@@ -1,63 +1,164 @@
-E Commerce
+E-Commerce
 
 # Please enter the commit message for your changes. Lines starting
 # with '#' will be ignored, and an empty message aborts the commit.
 #
 # On branch master
-#
-# Initial commit
-#
 # Changes to be committed:
-#	new file:   .env.example
-#	new file:   .git-crochet/FETCH_HEAD
-#	new file:   .git-crochet/HEAD
-#	new file:   .git-crochet/config
-#	new file:   .git-crochet/description
-#	new file:   .git-crochet/hooks/applypatch-msg.sample
-#	new file:   .git-crochet/hooks/commit-msg.sample
-#	new file:   .git-crochet/hooks/fsmonitor-watchman.sample
-#	new file:   .git-crochet/hooks/post-update.sample
-#	new file:   .git-crochet/hooks/pre-applypatch.sample
-#	new file:   .git-crochet/hooks/pre-commit.sample
-#	new file:   .git-crochet/hooks/pre-merge-commit.sample
-#	new file:   .git-crochet/hooks/pre-push.sample
-#	new file:   .git-crochet/hooks/pre-rebase.sample
-#	new file:   .git-crochet/hooks/pre-receive.sample
-#	new file:   .git-crochet/hooks/prepare-commit-msg.sample
-#	new file:   .git-crochet/hooks/push-to-checkout.sample
-#	new file:   .git-crochet/hooks/sendemail-validate.sample
-#	new file:   .git-crochet/hooks/update.sample
-#	new file:   .git-crochet/index.lock
-#	new file:   .git-crochet/info/exclude
-#	new file:   .gitignore
-#	new file:   Dockerfile
-#	new file:   README.md
-#	new file:   app/__init__.py
-#	new file:   app/database.py
-#	new file:   app/main.py
-#	new file:   app/models.py
-#	new file:   app/schemas.py
-#	new file:   app/seed.py
-#	new file:   docker-compose.yml
-#	new file:   frontend/Images/Crochet Rose Cardigan.jpg
-#	new file:   frontend/Images/Crochet Vest.jpg
-#	new file:   frontend/Images/classic-crewneck-sweater.jpg
-#	new file:   frontend/Images/cream-crochet-bag.jpg
-#	new file:   frontend/Images/cream-crochet-tote-bag.jpg
-#	new file:   frontend/Images/crochet-backpack.jpg
-#	new file:   frontend/Images/floral-shoulder-bag.jpg
-#	new file:   frontend/Images/hero-image.jpg
-#	new file:   frontend/Images/rose-bag.jpg
-#	new file:   frontend/app.js
-#	new file:   frontend/index.html
-#	new file:   frontend/product.html
-#	new file:   frontend/product.js
-#	new file:   frontend/products.js
-#	new file:   frontend/style.css
-#	new file:   requirements.txt
+#	new file:   .git-crochet/COMMIT_EDITMSG
+#	new file:   .git-crochet/index
+#	new file:   .git-crochet/logs/HEAD
+#	new file:   .git-crochet/logs/refs/heads/master
+#	new file:   .git-crochet/objects/07/2ca76bc96e848a1425cf8545f27ba9d128b4ea
+#	new file:   .git-crochet/objects/09/c7c9a671eb679fa7100c3ab249a91667f506e0
+#	new file:   .git-crochet/objects/0a/a3ffe88bf325d9544e75517a27a444fdfb6251
+#	new file:   .git-crochet/objects/0a/e1eadc3295bb7b4fb2e4c8f2addf5b02815183
+#	new file:   .git-crochet/objects/0c/c466b71edd922ab8c38d24b2888405afe192dc
+#	new file:   .git-crochet/objects/10/fa14c5ab0134436e2ae435138bf921eb477c60
+#	new file:   .git-crochet/objects/17/2ce515f5aae0f83aeca46a29ed1fd1e54e837b
+#	new file:   .git-crochet/objects/20/f35920c243b77d79ea830f8842c0644c67b620
+#	new file:   .git-crochet/objects/27/a05b999c42eacb1738b223615e87afe9f42536
+#	new file:   .git-crochet/objects/29/ed5ee486a4f07c3f0558101ef8efc46f3d6ab7
+#	new file:   .git-crochet/objects/39/9eab1924e39da570b389b0bef1ca713b3b05c3
+#	new file:   .git-crochet/objects/41/42082bcb939bbc17985a69ba748491ac6b62a5
+#	new file:   .git-crochet/objects/42/9e0a51c12efcc3dd2cdad7e7fc1ec971c9b739
+#	new file:   .git-crochet/objects/45/cd26697955f03146671f5d6209e5023a2628fb
+#	new file:   .git-crochet/objects/49/210b12be1e776be221156a264f76552394fc23
+#	new file:   .git-crochet/objects/49/8b267a8c7812490d6479839c5577eaaec79d62
+#	new file:   .git-crochet/objects/4a/8d2c521712e16034cde9c0f8eb88f5fdfb5b0a
+#	new file:   .git-crochet/objects/4c/e688d32b7532862767345f2b991ae856f7d4a8
+#	new file:   .git-crochet/objects/55/e1b7f1dee0eb404d5e181486249a45ea09fe7b
+#	new file:   .git-crochet/objects/56/9b7d00c57a582328a7d06eb1cbe8d019a7bee4
+#	new file:   .git-crochet/objects/5d/1a028d87df933d0e9ae5587b7e385c37ccede6
+#	new file:   .git-crochet/objects/5f/ad399bf66a9601de8e455fe47adafc38bc1f1d
+#	new file:   .git-crochet/objects/5f/c65ea86d206e86141847e7bf2d13606267ee38
+#	new file:   .git-crochet/objects/64/0bcf874dc0bef6d128d09ed4881f0616395ed8
+#	new file:   .git-crochet/objects/67/6f882cbdfc6edd04ff580c499cbfc3e2222968
+#	new file:   .git-crochet/objects/6c/bef5c370d8c3486ca85423dd70440c5e0a2aa2
+#	new file:   .git-crochet/objects/6e/d6fe16afe938aa72f02bc3a750bacc32e0eb04
+#	new file:   .git-crochet/objects/74/a3d8a404978b9986a8ae1a7d503b098fe9b701
+#	new file:   .git-crochet/objects/87/3f8f30348a347c9f98cd0c5698ac276e2af5ae
+#	new file:   .git-crochet/objects/9a/cbef05362b214201e0f22469bf7b066260b70d
+#	new file:   .git-crochet/objects/a1/fd29ec14823d8bc4a8d1a2cfe35451580f5118
+#	new file:   .git-crochet/objects/a3/5e997fca6bd572b3315787c79afe425ec88c03
+#	new file:   .git-crochet/objects/a5/196d1be8fb59edf8062bef36d3a602e0812139
+#	new file:   .git-crochet/objects/a5/d7b84a673458d14d9aab082183a1968c2c7492
+#	new file:   .git-crochet/objects/af/2df9cecfbceb0b6c0dc843a9bed17330abc32f
+#	new file:   .git-crochet/objects/af/4d4b61de8ced36ed0de8db8aa3f99691ecfe7d
+#	new file:   .git-crochet/objects/af/5a0c0018b5e9c04b56ac52f21b4d28f48d99ea
+#	new file:   .git-crochet/objects/b0/139d8b10e80ae9591cd4eb88748e1a0aa3db6a
+#	new file:   .git-crochet/objects/b1/cc9cdd2dad4f6312670334608370db838fb816
+#	new file:   .git-crochet/objects/c0/82b0fbae5a81cdffb950555a58dbcccaf31ef7
+#	new file:   .git-crochet/objects/c4/d426bc6ee9430ee7813263ce6d5da7ec78c3c6
+#	new file:   .git-crochet/objects/c8/8b2a15165058d5921a3ffd7cdffe9fd5c73f48
+#	new file:   .git-crochet/objects/c8/ecba275b9ee3f7e2fcdda511b186c386db0d3c
+#	new file:   .git-crochet/objects/cb/089cd89a7d7686d284d8761201649346b5aa1c
+#	new file:   .git-crochet/objects/d5/45cdabdbddafca3501d2114506fc86e50e9824
+#	new file:   .git-crochet/objects/d6/a0009f3a9e2f2820b5794483a353b088574658
+#	new file:   .git-crochet/objects/d8/e0f9ed954bdb36fe0b0911fe6f6aa52a989563
+#	new file:   .git-crochet/objects/de/cad83cfee6f2cdbcc26068d04ef9571ca7e69b
+#	new file:   .git-crochet/objects/e6/9de29bb2d1d6434b8b29ae775ad8c2e48c5391
+#	new file:   .git-crochet/objects/ec/17ec1939b7c3e86b7cb6c0c4de6b0818a7e75e
+#	new file:   .git-crochet/objects/ee/e1edbbcda5ebe2fcf9d2c9eae7ede1c9b2faa1
+#	new file:   .git-crochet/objects/f7/458efe62f2c7f945cbf982e596ab0bccdad641
+#	new file:   .git-crochet/objects/ff/1a8f4c5394acb79c95001ae8d695599691127d
+#	new file:   .git-crochet/refs/heads/master
+#
+# Changes not staged for commit:
+#	modified:   .git-crochet/COMMIT_EDITMSG
+#	modified:   .git-crochet/index
 #
 # Untracked files:
-#	.git-crochet/COMMIT_EDITMSG
-#	.git-crochet/index
-#	.git-crochet/objects/
+#	.git-crochet/objects/02/
+#	.git-crochet/objects/0c/860ddbe9fe4489548c571641a049d94a5901b3
+#	.git-crochet/objects/0e/
+#	.git-crochet/objects/0f/
+#	.git-crochet/objects/16/
+#	.git-crochet/objects/17/c8d93ced73ec5db532487582e5971988714a58
+#	.git-crochet/objects/19/
+#	.git-crochet/objects/1a/
+#	.git-crochet/objects/1d/
+#	.git-crochet/objects/1f/
+#	.git-crochet/objects/20/0964a1c43b44446fa35958dd9d5c276d397438
+#	.git-crochet/objects/25/
+#	.git-crochet/objects/2b/
+#	.git-crochet/objects/2c/
+#	.git-crochet/objects/36/
+#	.git-crochet/objects/39/93cf47cedfa47fabdf7e6ac03c9b321efbc7d4
+#	.git-crochet/objects/3b/
+#	.git-crochet/objects/3c/
+#	.git-crochet/objects/3d/
+#	.git-crochet/objects/3e/
+#	.git-crochet/objects/41/45b46f97183c8188447986e689e2b7a4f9f5a0
+#	.git-crochet/objects/41/6452a95ff51ae5f19dd0d95943ec327fa0c11c
+#	.git-crochet/objects/45/e162bc9f7b4af0d89b5e67237a3c1d4034c61e
+#	.git-crochet/objects/46/
+#	.git-crochet/objects/4d/
+#	.git-crochet/objects/51/
+#	.git-crochet/objects/54/
+#	.git-crochet/objects/55/568fe3548e957e5954aab6c0bd8c38941f1a4f
+#	.git-crochet/objects/58/
+#	.git-crochet/objects/5c/
+#	.git-crochet/objects/61/
+#	.git-crochet/objects/62/
+#	.git-crochet/objects/6b/
+#	.git-crochet/objects/6d/
+#	.git-crochet/objects/6e/15c9f87ae64d03044203a06e4f7500bf5cfe06
+#	.git-crochet/objects/71/
+#	.git-crochet/objects/75/
+#	.git-crochet/objects/7c/
+#	.git-crochet/objects/7d/
+#	.git-crochet/objects/84/
+#	.git-crochet/objects/87/83ed4ff5fbbc1e2cbf5c5745db5bcf1f94a17b
+#	.git-crochet/objects/87/c80fb14553c1b7a32daa7cd4f468929f27884f
+#	.git-crochet/objects/89/
+#	.git-crochet/objects/8b/
+#	.git-crochet/objects/8c/
+#	.git-crochet/objects/8d/
+#	.git-crochet/objects/91/
+#	.git-crochet/objects/92/
+#	.git-crochet/objects/93/
+#	.git-crochet/objects/95/
+#	.git-crochet/objects/98/
+#	.git-crochet/objects/99/
+#	.git-crochet/objects/9a/7a16bac0cb0673570da2c5a9b524f4cd1e987e
+#	.git-crochet/objects/9d/
+#	.git-crochet/objects/a6/
+#	.git-crochet/objects/aa/
+#	.git-crochet/objects/ac/
+#	.git-crochet/objects/ad/
+#	.git-crochet/objects/ae/
+#	.git-crochet/objects/b0/98b0b66e206a72124d32206debad73e240f4ee
+#	.git-crochet/objects/b4/
+#	.git-crochet/objects/b5/
+#	.git-crochet/objects/b6/
+#	.git-crochet/objects/b7/
+#	.git-crochet/objects/be/
+#	.git-crochet/objects/bf/
+#	.git-crochet/objects/c1/
+#	.git-crochet/objects/c2/
+#	.git-crochet/objects/c3/
+#	.git-crochet/objects/c4/5f2d2a476d4f5c85c7009d06f9fa7f97c6e178
+#	.git-crochet/objects/c6/
+#	.git-crochet/objects/ca/
+#	.git-crochet/objects/d2/
+#	.git-crochet/objects/d3/
+#	.git-crochet/objects/d4/
+#	.git-crochet/objects/d7/
+#	.git-crochet/objects/db/
+#	.git-crochet/objects/dc/
+#	.git-crochet/objects/dd/
+#	.git-crochet/objects/de/9e6e93e7a7eb203bd4d4fd14a4d0c8c21f26f8
+#	.git-crochet/objects/de/acbbf41121d33115d7e14d0d7805cf7bf93193
+#	.git-crochet/objects/e0/
+#	.git-crochet/objects/e2/
+#	.git-crochet/objects/e6/eb2a196cb2b2af57fbfdd7c63b108023f9ea51
+#	.git-crochet/objects/e8/
+#	.git-crochet/objects/ea/
+#	.git-crochet/objects/eb/
+#	.git-crochet/objects/f3/
+#	.git-crochet/objects/f4/
+#	.git-crochet/objects/f6/
+#	.git-crochet/objects/fb/
+#	.git-crochet/objects/fe/
 #
