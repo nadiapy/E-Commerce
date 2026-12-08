@@ -1,0 +1,63 @@
+E Commerce
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch master
+#
+# Initial commit
+#
+# Changes to be committed:
+#	new file:   .env.example
+#	new file:   .git-crochet/FETCH_HEAD
+#	new file:   .git-crochet/HEAD
+#	new file:   .git-crochet/config
+#	new file:   .git-crochet/description
+#	new file:   .git-crochet/hooks/applypatch-msg.sample
+#	new file:   .git-crochet/hooks/commit-msg.sample
+#	new file:   .git-crochet/hooks/fsmonitor-watchman.sample
+#	new file:   .git-crochet/hooks/post-update.sample
+#	new file:   .git-crochet/hooks/pre-applypatch.sample
+#	new file:   .git-crochet/hooks/pre-commit.sample
+#	new file:   .git-crochet/hooks/pre-merge-commit.sample
+#	new file:   .git-crochet/hooks/pre-push.sample
+#	new file:   .git-crochet/hooks/pre-rebase.sample
+#	new file:   .git-crochet/hooks/pre-receive.sample
+#	new file:   .git-crochet/hooks/prepare-commit-msg.sample
+#	new file:   .git-crochet/hooks/push-to-checkout.sample
+#	new file:   .git-crochet/hooks/sendemail-validate.sample
+#	new file:   .git-crochet/hooks/update.sample
+#	new file:   .git-crochet/index.lock
+#	new file:   .git-crochet/info/exclude
+#	new file:   .gitignore
+#	new file:   Dockerfile
+#	new file:   README.md
+#	new file:   app/__init__.py
+#	new file:   app/database.py
+#	new file:   app/main.py
+#	new file:   app/models.py
+#	new file:   app/schemas.py
+#	new file:   app/seed.py
+#	new file:   docker-compose.yml
+#	new file:   frontend/Images/Crochet Rose Cardigan.jpg
+#	new file:   frontend/Images/Crochet Vest.jpg
+#	new file:   frontend/Images/classic-crewneck-sweater.jpg
+#	new file:   frontend/Images/cream-crochet-bag.jpg
+#	new file:   frontend/Images/cream-crochet-tote-bag.jpg
+#	new file:   frontend/Images/crochet-backpack.jpg
+#	new file:   frontend/Images/floral-shoulder-bag.jpg
+#	new file:   frontend/Images/hero-image.jpg
+#	new file:   frontend/Images/rose-bag.jpg
+#	new file:   frontend/app.js
+#	new file:   frontend/index.html
+#	new file:   frontend/product.html
+#	new file:   frontend/product.js
+#	new file:   frontend/products.js
+#	new file:   frontend/style.css
+#	new file:   requirements.txt
+#
+# Untracked files:
+#	.git-crochet/COMMIT_EDITMSG
+#	.git-crochet/index
+#	.git-crochet/objects/
+#
